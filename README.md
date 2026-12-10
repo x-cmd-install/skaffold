@@ -14,13 +14,13 @@ x install skaffold
 
 ## Code insight
 
-Total: **2,729,697** lines of code across **12479** files in the top 5 languages.
+Total: **2,764,148** lines of code across **12503** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 2,259,227 | 560,276 | 313,686 | 11288 |
-| Json | 383,515 | 0 | 400 | 259 |
-| AssemblyGAS | 32,905 | 1,952 | 3,822 | 100 |
+| Go | 2,292,698 | 564,699 | 317,277 | 11307 |
+| Json | 383,535 | 0 | 400 | 259 |
+| AssemblyGAS | 33,865 | 2,038 | 3,951 | 105 |
 | Yaml | 21,936 | 1,047 | 622 | 743 |
 | Protobuf | 10,489 | 22,265 | 5,224 | 89 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.25.0` (2026-09-16)
-- **Last commit**: 2026-12-07
+- **Last commit**: 2026-12-09
 - **Assets in release**: 22
 
 ## Popularity
 
-- **Stars**: 15,926 · **Forks**: 1,712 · **Open issues**: 4,283 · **Contributors**: 443
+- **Stars**: 15,927 · **Forks**: 1,713 · **Open issues**: 4,284 · **Contributors**: 443
 
 ## Totals (cumulative)
 
-- **Releases**: 201 · **Merged PRs**: 4893 · **Open PRs**: 88 · **Closed issues**: 3447 · **Open issues**: 836 · **Commits**: 9262
+- **Releases**: 201 · **Merged PRs**: 4894 · **Open PRs**: 89 · **Closed issues**: 3447 · **Open issues**: 837 · **Commits**: 9263
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 6 | 7 | 0 | 1 | 5 |
-| last60d | 2026-10-10 | 0 | 10 | 10 | 0 | 1 | 10 |
-| 90d | 2026-09-10 | 1 | 18 | 15 | 2 | 2 | 20 |
-| last180d | 2026-06-12 | 3 | 44 | 31 | 3 | 14 | 46 |
-| 360d | 2025-12-14 | 14 | 122 | 54 | 11 | 28 | 117 |
-| last720d | 2024-12-19 | 21 | 273 | 73 | 39 | 78 | 272 |
+| 30d | 2026-11-10 | 0 | 7 | 8 | 0 | 2 | 6 |
+| last60d | 2026-10-11 | 0 | 11 | 11 | 0 | 2 | 11 |
+| 90d | 2026-09-11 | 1 | 18 | 16 | 1 | 3 | 21 |
+| last180d | 2026-06-13 | 3 | 45 | 32 | 3 | 15 | 47 |
+| 360d | 2025-12-15 | 14 | 122 | 55 | 11 | 29 | 118 |
+| last720d | 2024-12-20 | 21 | 273 | 74 | 39 | 79 | 272 |
 
 ## Release assets
 
@@ -92,18 +92,6 @@ Lowest-scoring checks:
 | [VERSION](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.25.0/VERSION) | 8 B | `other` |
 | [VERSION.sig](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.25.0/VERSION.sig) | 70 B | `other` |
 
-## Distribution status
-
-Reported by **80** distros on [repology.org](https://repology.org/project/skaffold). **14** are ✅ on the latest upstream release, **10** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `2.25.0` | ✅ latest |
-| Homebrew | `2.25.0` | ✅ latest |
-| Nix unstable | `2.25.0` | ✅ latest |
-| Void | `2.24.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.25.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for skaffold lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `skaffold` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -113,4 +101,4 @@ Install metadata for skaffold lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:18:04Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T16:13:02Z._
