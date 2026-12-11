@@ -14,15 +14,15 @@ x install skaffold
 
 ## Code insight
 
-Total: **2,764,148** lines of code across **12503** files in the top 5 languages.
+Total: **2,839,523** lines of code across **12787** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 2,292,698 | 564,699 | 317,277 | 11307 |
-| Json | 383,535 | 0 | 400 | 259 |
-| AssemblyGAS | 33,865 | 2,038 | 3,951 | 105 |
-| Yaml | 21,936 | 1,047 | 622 | 743 |
-| Protobuf | 10,489 | 22,265 | 5,224 | 89 |
+| Go | 2,327,553 | 577,457 | 320,709 | 11569 |
+| Json | 404,226 | 0 | 400 | 264 |
+| AssemblyGAS | 53,632 | 2,622 | 4,652 | 118 |
+| Yaml | 22,140 | 1,056 | 632 | 750 |
+| Protobuf | 10,452 | 22,217 | 5,203 | 86 |
 
 ## OpenSSF Scorecard
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.25.0` (2026-09-16)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-10
 - **Assets in release**: 22
 
 ## Popularity
 
-- **Stars**: 15,927 · **Forks**: 1,713 · **Open issues**: 4,284 · **Contributors**: 443
+- **Stars**: 15,929 · **Forks**: 1,713 · **Open issues**: 4,284 · **Contributors**: 443
 
 ## Totals (cumulative)
 
-- **Releases**: 201 · **Merged PRs**: 4894 · **Open PRs**: 89 · **Closed issues**: 3447 · **Open issues**: 837 · **Commits**: 9263
+- **Releases**: 201 · **Merged PRs**: 4897 · **Open PRs**: 91 · **Closed issues**: 3447 · **Open issues**: 837 · **Commits**: 9266
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 7 | 8 | 0 | 2 | 6 |
-| last60d | 2026-10-11 | 0 | 11 | 11 | 0 | 2 | 11 |
-| 90d | 2026-09-11 | 1 | 18 | 16 | 1 | 3 | 21 |
-| last180d | 2026-06-13 | 3 | 45 | 32 | 3 | 15 | 47 |
-| 360d | 2025-12-15 | 14 | 122 | 55 | 11 | 29 | 118 |
-| last720d | 2024-12-20 | 21 | 273 | 74 | 39 | 79 | 272 |
+| 30d | 2026-11-11 | 0 | 9 | 10 | 0 | 2 | 9 |
+| last60d | 2026-10-12 | 0 | 14 | 12 | 0 | 2 | 14 |
+| 90d | 2026-09-12 | 1 | 21 | 18 | 1 | 3 | 24 |
+| last180d | 2026-06-14 | 3 | 48 | 34 | 3 | 15 | 50 |
+| 360d | 2025-12-16 | 14 | 125 | 57 | 11 | 29 | 121 |
+| last720d | 2024-12-21 | 21 | 276 | 76 | 39 | 79 | 275 |
 
 ## Release assets
 
@@ -101,4 +101,4 @@ Install metadata for skaffold lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:13:02Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:25:58Z._
