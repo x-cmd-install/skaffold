@@ -42,55 +42,55 @@ x install skaffold
 
 ## 发布
 
-- **最新版本**: `v2.25.0` (2026-09-16)
-- **最近提交**: 2026-12-10
+- **最新版本**: `v2.26.0` (2026-12-11)
+- **最近提交**: 2026-12-11
 - **Release 含资产**: 22 个
 
 ## 流行度
 
-- **Star**: 15,929 · **Fork**: 1,713 · **开放 issue**: 4,284 · **贡献者**: 443
+- **Star**: 15,930 · **Fork**: 1,713 · **开放 issue**: 4,284 · **贡献者**: 443
 
 ## 累计统计
 
-- **发布数**: 201 · **已合并 PR**: 4897 · **开放 PR**: 91 · **已关闭 issue**: 3447 · **开放 issue**: 837 · **提交数**: 9266
+- **发布数**: 202 · **已合并 PR**: 4898 · **开放 PR**: 90 · **已关闭 issue**: 3447 · **开放 issue**: 837 · **提交数**: 9267
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 9 | 10 | 0 | 2 | 9 |
-| last60d | 2026-10-12 | 0 | 14 | 12 | 0 | 2 | 14 |
-| 90d | 2026-09-12 | 1 | 21 | 18 | 1 | 3 | 24 |
-| last180d | 2026-06-14 | 3 | 48 | 34 | 3 | 15 | 50 |
-| 360d | 2025-12-16 | 14 | 125 | 57 | 11 | 29 | 121 |
-| last720d | 2024-12-21 | 21 | 276 | 76 | 39 | 79 | 275 |
+| 30d | 2026-11-12 | 1 | 10 | 9 | 0 | 2 | 10 |
+| last60d | 2026-10-13 | 1 | 15 | 11 | 0 | 2 | 15 |
+| 90d | 2026-09-13 | 2 | 22 | 17 | 1 | 3 | 25 |
+| last180d | 2026-06-15 | 4 | 49 | 33 | 3 | 15 | 51 |
+| 360d | 2025-12-17 | 15 | 126 | 55 | 11 | 29 | 122 |
+| last720d | 2024-12-22 | 22 | 277 | 75 | 39 | 79 | 276 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [skaffold-darwin-amd64](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.25.0/skaffold-darwin-amd64) | 129.7 MiB | `native/darwin/x64` |
-| [skaffold-darwin-amd64.sha256](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.25.0/skaffold-darwin-amd64.sha256) | 88 B | `native/darwin/x64` |
-| [skaffold-darwin-amd64.sha256.sig](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.25.0/skaffold-darwin-amd64.sha256.sig) | 71 B | `native/darwin/x64` |
-| [skaffold-darwin-amd64.sig](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.25.0/skaffold-darwin-amd64.sig) | 71 B | `native/darwin/x64` |
-| [skaffold-darwin-arm64](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.25.0/skaffold-darwin-arm64) | 121.7 MiB | `native/darwin/arm64` |
-| [skaffold-darwin-arm64.sha256](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.25.0/skaffold-darwin-arm64.sha256) | 88 B | `native/darwin/arm64` |
-| [skaffold-darwin-arm64.sha256.sig](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.25.0/skaffold-darwin-arm64.sha256.sig) | 71 B | `native/darwin/arm64` |
-| [skaffold-darwin-arm64.sig](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.25.0/skaffold-darwin-arm64.sig) | 72 B | `native/darwin/arm64` |
-| [skaffold-linux-amd64](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.25.0/skaffold-linux-amd64) | 121.8 MiB | `native/linux/x64` |
-| [skaffold-linux-amd64.sha256](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.25.0/skaffold-linux-amd64.sha256) | 87 B | `native/linux/x64` |
-| [skaffold-linux-amd64.sha256.sig](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.25.0/skaffold-linux-amd64.sha256.sig) | 72 B | `native/linux/x64` |
-| [skaffold-linux-amd64.sig](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.25.0/skaffold-linux-amd64.sig) | 72 B | `native/linux/x64` |
-| [skaffold-linux-arm64](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.25.0/skaffold-linux-arm64) | 113.5 MiB | `native/linux/arm64` |
-| [skaffold-linux-arm64.sha256](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.25.0/skaffold-linux-arm64.sha256) | 87 B | `native/linux/arm64` |
-| [skaffold-linux-arm64.sha256.sig](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.25.0/skaffold-linux-arm64.sha256.sig) | 70 B | `native/linux/arm64` |
-| [skaffold-linux-arm64.sig](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.25.0/skaffold-linux-arm64.sig) | 71 B | `native/linux/arm64` |
-| [skaffold-windows-amd64.exe](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.25.0/skaffold-windows-amd64.exe) | 114.4 MiB | `native/win/x64` |
-| [skaffold-windows-amd64.exe.sha256](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.25.0/skaffold-windows-amd64.exe.sha256) | 93 B | `native/win/x64` |
-| [skaffold-windows-amd64.exe.sha256.sig](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.25.0/skaffold-windows-amd64.exe.sha256.sig) | 70 B | `native/win/x64` |
-| [skaffold-windows-amd64.exe.sig](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.25.0/skaffold-windows-amd64.exe.sig) | 72 B | `native/win/x64` |
-| [VERSION](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.25.0/VERSION) | 8 B | `other` |
-| [VERSION.sig](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.25.0/VERSION.sig) | 70 B | `other` |
+| [skaffold-darwin-amd64](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.26.0/skaffold-darwin-amd64) | 129.6 MiB | `native/darwin/x64` |
+| [skaffold-darwin-amd64.sha256](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.26.0/skaffold-darwin-amd64.sha256) | 88 B | `native/darwin/x64` |
+| [skaffold-darwin-amd64.sha256.sig](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.26.0/skaffold-darwin-amd64.sha256.sig) | 71 B | `native/darwin/x64` |
+| [skaffold-darwin-amd64.sig](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.26.0/skaffold-darwin-amd64.sig) | 72 B | `native/darwin/x64` |
+| [skaffold-darwin-arm64](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.26.0/skaffold-darwin-arm64) | 121.5 MiB | `native/darwin/arm64` |
+| [skaffold-darwin-arm64.sha256](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.26.0/skaffold-darwin-arm64.sha256) | 88 B | `native/darwin/arm64` |
+| [skaffold-darwin-arm64.sha256.sig](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.26.0/skaffold-darwin-arm64.sha256.sig) | 71 B | `native/darwin/arm64` |
+| [skaffold-darwin-arm64.sig](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.26.0/skaffold-darwin-arm64.sig) | 71 B | `native/darwin/arm64` |
+| [skaffold-linux-amd64](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.26.0/skaffold-linux-amd64) | 126.0 MiB | `native/linux/x64` |
+| [skaffold-linux-amd64.sha256](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.26.0/skaffold-linux-amd64.sha256) | 87 B | `native/linux/x64` |
+| [skaffold-linux-amd64.sha256.sig](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.26.0/skaffold-linux-amd64.sha256.sig) | 71 B | `native/linux/x64` |
+| [skaffold-linux-amd64.sig](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.26.0/skaffold-linux-amd64.sig) | 71 B | `native/linux/x64` |
+| [skaffold-linux-arm64](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.26.0/skaffold-linux-arm64) | 117.6 MiB | `native/linux/arm64` |
+| [skaffold-linux-arm64.sha256](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.26.0/skaffold-linux-arm64.sha256) | 87 B | `native/linux/arm64` |
+| [skaffold-linux-arm64.sha256.sig](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.26.0/skaffold-linux-arm64.sha256.sig) | 70 B | `native/linux/arm64` |
+| [skaffold-linux-arm64.sig](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.26.0/skaffold-linux-arm64.sig) | 71 B | `native/linux/arm64` |
+| [skaffold-windows-amd64.exe](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.26.0/skaffold-windows-amd64.exe) | 118.8 MiB | `native/win/x64` |
+| [skaffold-windows-amd64.exe.sha256](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.26.0/skaffold-windows-amd64.exe.sha256) | 93 B | `native/win/x64` |
+| [skaffold-windows-amd64.exe.sha256.sig](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.26.0/skaffold-windows-amd64.exe.sha256.sig) | 70 B | `native/win/x64` |
+| [skaffold-windows-amd64.exe.sig](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.26.0/skaffold-windows-amd64.exe.sig) | 72 B | `native/win/x64` |
+| [VERSION](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.26.0/VERSION) | 8 B | `other` |
+| [VERSION.sig](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.26.0/VERSION.sig) | 71 B | `other` |
 
 ## 改进这些数据
 
@@ -101,4 +101,4 @@ skaffold 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261211.yml` · 2026-12-11T15:25:59Z._
+_数据快照: `data/card/261212.yml` · 2026-12-12T15:42:47Z._
