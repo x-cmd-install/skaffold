@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 135880320,
       "digest": "sha256:8d8143c2bc525e468e2746b865f157d1593d042c5a892f9f4a998969e6d95a66",
-      "download_count": 38,
+      "download_count": 42,
       "created_at": "2026-12-11T17:17:07Z",
       "updated_at": "2026-12-11T17:17:12Z",
       "browser_download_url": "https://github.com/GoogleContainerTools/skaffold/releases/download/v2.26.0/skaffold-darwin-amd64"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 88,
       "digest": "sha256:d5b07ada34f439e676cee26ffb9f215b1aff447109a9c374fd71e273e64a53d0",
-      "download_count": 124,
+      "download_count": 128,
       "created_at": "2026-12-11T17:17:07Z",
       "updated_at": "2026-12-11T17:17:07Z",
       "browser_download_url": "https://github.com/GoogleContainerTools/skaffold/releases/download/v2.26.0/skaffold-darwin-amd64.sha256"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 127350496,
       "digest": "sha256:b366eceeee29646c92949a5609461360cce25b6c1ec99e0a2100d38e2e4fb743",
-      "download_count": 53,
+      "download_count": 61,
       "created_at": "2026-12-11T17:17:07Z",
       "updated_at": "2026-12-11T17:17:11Z",
       "browser_download_url": "https://github.com/GoogleContainerTools/skaffold/releases/download/v2.26.0/skaffold-darwin-arm64"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 88,
       "digest": "sha256:3a1d20fbe36bc6fe349492c7bc43ebc7e62e3b746d9b4dd2841ec4df38a2dc37",
-      "download_count": 573,
+      "download_count": 706,
       "created_at": "2026-12-11T17:17:08Z",
       "updated_at": "2026-12-11T17:17:08Z",
       "browser_download_url": "https://github.com/GoogleContainerTools/skaffold/releases/download/v2.26.0/skaffold-darwin-arm64.sha256"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 132124296,
       "digest": "sha256:29ddc9e660d7a244ed8e896391720c0c9ffb30c8a388df0714ff868f58597f8e",
-      "download_count": 294,
+      "download_count": 364,
       "created_at": "2026-12-11T17:17:09Z",
       "updated_at": "2026-12-11T17:17:14Z",
       "browser_download_url": "https://github.com/GoogleContainerTools/skaffold/releases/download/v2.26.0/skaffold-linux-amd64"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 87,
       "digest": "sha256:601c45c3efb256c843f0bf996d98e1c810ae6eb14c403463a774e94ae5e8a374",
-      "download_count": 407,
+      "download_count": 468,
       "created_at": "2026-12-11T17:17:09Z",
       "updated_at": "2026-12-11T17:17:09Z",
       "browser_download_url": "https://github.com/GoogleContainerTools/skaffold/releases/download/v2.26.0/skaffold-linux-amd64.sha256"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 71,
       "digest": "sha256:0261ea92a0671c3186e36feb8657bc23df3febabf74dec3eb3f60f5699f63c84",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-12-11T17:17:09Z",
       "updated_at": "2026-12-11T17:17:09Z",
       "browser_download_url": "https://github.com/GoogleContainerTools/skaffold/releases/download/v2.26.0/skaffold-linux-amd64.sha256.sig"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 123327744,
       "digest": "sha256:3c5cef74dc734cef7571123d15dab354fa903616ef2af38f451165e885ad942d",
-      "download_count": 51,
+      "download_count": 55,
       "created_at": "2026-12-11T17:17:10Z",
       "updated_at": "2026-12-11T17:17:13Z",
       "browser_download_url": "https://github.com/GoogleContainerTools/skaffold/releases/download/v2.26.0/skaffold-linux-arm64"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 87,
       "digest": "sha256:9901c44dbcc6bfb98f0e4800aab99c3bcb61e29e975c529ca07205c7de9be4cb",
-      "download_count": 463,
+      "download_count": 592,
       "created_at": "2026-12-11T17:17:11Z",
       "updated_at": "2026-12-11T17:17:11Z",
       "browser_download_url": "https://github.com/GoogleContainerTools/skaffold/releases/download/v2.26.0/skaffold-linux-arm64.sha256"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 124596888,
       "digest": "sha256:7a5ce21a55fb668d4fc629dec727d7d56a3a38a5be886e614fcaff74ee5fc28a",
-      "download_count": 279,
+      "download_count": 308,
       "created_at": "2026-12-11T17:17:12Z",
       "updated_at": "2026-12-11T17:17:21Z",
       "browser_download_url": "https://github.com/GoogleContainerTools/skaffold/releases/download/v2.26.0/skaffold-windows-amd64.exe"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 93,
       "digest": "sha256:f63e6f1f4aa93a1e0d3ccf3b8478ba1c1062ebc0562674879542f4347774c8b0",
-      "download_count": 477,
+      "download_count": 609,
       "created_at": "2026-12-11T17:17:12Z",
       "updated_at": "2026-12-11T17:17:13Z",
       "browser_download_url": "https://github.com/GoogleContainerTools/skaffold/releases/download/v2.26.0/skaffold-windows-amd64.exe.sha256"
