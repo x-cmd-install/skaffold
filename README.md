@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 15,941 · **Forks**: 1,715 · **Open issues**: 4,284 · **Contributors**: 443
+- **Stars**: 15,940 · **Forks**: 1,716 · **Open issues**: 4,284 · **Contributors**: 443
 
 ## Totals (cumulative)
 
-- **Releases**: 202 · **Merged PRs**: 4898 · **Open PRs**: 92 · **Closed issues**: 3447 · **Open issues**: 837 · **Commits**: 9267
+- **Releases**: 202 · **Merged PRs**: 4898 · **Open PRs**: 93 · **Closed issues**: 3447 · **Open issues**: 837 · **Commits**: 9267
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 7 | 8 | 0 | 1 | 8 |
-| last60d | 2026-10-21 | 1 | 14 | 11 | 0 | 2 | 15 |
-| 90d | 2026-09-21 | 1 | 16 | 19 | 0 | 3 | 17 |
-| last180d | 2026-06-23 | 4 | 44 | 34 | 3 | 12 | 51 |
-| 360d | 2025-12-25 | 15 | 125 | 56 | 11 | 28 | 122 |
-| last720d | 2024-12-30 | 22 | 276 | 76 | 39 | 78 | 275 |
+| 30d | 2026-11-21 | 1 | 7 | 9 | 0 | 1 | 7 |
+| last60d | 2026-10-22 | 1 | 14 | 12 | 0 | 2 | 14 |
+| 90d | 2026-09-22 | 1 | 16 | 20 | 0 | 3 | 17 |
+| last180d | 2026-06-24 | 4 | 44 | 35 | 3 | 12 | 39 |
+| 360d | 2025-12-26 | 15 | 125 | 57 | 11 | 28 | 122 |
+| last720d | 2024-12-31 | 22 | 276 | 77 | 39 | 78 | 275 |
 
 ## Release assets
 
@@ -101,4 +101,4 @@ Install metadata for skaffold lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:11:50Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:49:45Z._
