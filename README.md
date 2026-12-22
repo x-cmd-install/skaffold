@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 7 | 9 | 0 | 1 | 7 |
-| last60d | 2026-10-22 | 1 | 14 | 12 | 0 | 2 | 14 |
-| 90d | 2026-09-22 | 1 | 16 | 20 | 0 | 3 | 17 |
-| last180d | 2026-06-24 | 4 | 44 | 35 | 3 | 12 | 39 |
-| 360d | 2025-12-26 | 15 | 125 | 57 | 11 | 28 | 122 |
-| last720d | 2024-12-31 | 22 | 276 | 77 | 39 | 78 | 275 |
+| 30d | 2026-11-22 | 1 | 7 | 9 | 0 | 1 | 7 |
+| last60d | 2026-10-23 | 1 | 14 | 12 | 0 | 2 | 14 |
+| 90d | 2026-09-23 | 1 | 16 | 20 | 0 | 3 | 17 |
+| last180d | 2026-06-25 | 4 | 40 | 35 | 3 | 12 | 39 |
+| 360d | 2025-12-27 | 15 | 125 | 57 | 11 | 28 | 122 |
+| last720d | 2025-01-01 | 22 | 276 | 77 | 39 | 78 | 275 |
 
 ## Release assets
 
@@ -92,6 +92,18 @@ Lowest-scoring checks:
 | [VERSION](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.26.0/VERSION) | 8 B | `other` |
 | [VERSION.sig](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.26.0/VERSION.sig) | 71 B | `other` |
 
+## Distribution status
+
+Reported by **80** distros on [repology.org](https://repology.org/project/skaffold). **5** are ✅ on the latest upstream release, **19** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `2.25.0` | ⚠️ outdated |
+| Homebrew | `2.26.0` | ✅ latest |
+| Nix unstable | `2.25.0` | ⚠️ outdated |
+| Void | `2.24.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.26.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for skaffold lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `skaffold` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -101,4 +113,4 @@ Install metadata for skaffold lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:49:45Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:51:02Z._
