@@ -2,8 +2,8 @@
   subrepo: devops
   binname: skaffold
   visiblename: skaffold
-  version: 2.11.0
-  origversion: 2.11.0-1~ops2deb
+  version: 2.8.0
+  origversion: 2.8.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -14,7 +14,7 @@
   visiblename: skaffold
   version: 2.25.0
   origversion: 2.25.0-1
-  status: newest
+  status: outdated
   summary: A command line tool that facilitates continuous development for Kubernetes applications
   licenses:
     - Apache-2.0
@@ -47,12 +47,12 @@
   visiblename: Skaffold (Install)
   version: 2.25.0
   origversion: null
-  status: newest
+  status: outdated
   summary: skaffold
 - repo: homebrew
   srcname: skaffold
   visiblename: skaffold
-  version: 2.25.0
+  version: 2.26.0
   origversion: null
   status: newest
   summary: Easy and Repeatable Kubernetes Development
@@ -67,7 +67,7 @@
   srcname: devel/skaffold
   binname: skaffold
   visiblename: skaffold
-  version: 2.25.0
+  version: 2.26.0
   origversion: null
   status: newest
   summary: Skaffold is a command line tool that facilitates continuous development for Kubernetes applications
@@ -85,7 +85,7 @@
   visiblename: skaffold
   version: 2.25.0
   origversion: 2.25.0-1
-  status: newest
+  status: outdated
   summary: A command line tool that facilitates continuous development for Kubernetes applications
   licenses:
     - Apache-2.0
@@ -96,7 +96,7 @@
   visiblename: skaffold
   version: 2.25.0
   origversion: 2.25.0-1
-  status: newest
+  status: outdated
   summary: A command line tool that facilitates continuous development for Kubernetes applications
   licenses:
     - Apache-2.0
@@ -107,7 +107,7 @@
   visiblename: skaffold
   version: 2.25.0
   origversion: 2.25.0-1
-  status: newest
+  status: outdated
   summary: A command line tool that facilitates continuous development for Kubernetes applications
   licenses:
     - Apache-2.0
@@ -175,7 +175,7 @@
   visiblename: skaffold
   version: 2.25.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Easy and Repeatable Kubernetes Development
   maintainers:
     - vincent@sbr.pm
@@ -186,7 +186,7 @@
   visiblename: skaffold
   version: 2.25.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Easy and Repeatable Kubernetes Development
   maintainers:
     - vincent@sbr.pm
@@ -203,8 +203,8 @@
     - skaffold-fish-completion
     - skaffold-zsh-completion
   visiblename: skaffold
-  version: 2.25.0
-  origversion: 2.25.0-1.1
+  version: 2.26.0
+  origversion: 2.26.0-1.1
   status: newest
   summary: Easy and Repeatable Kubernetes Development
   licenses:
@@ -228,7 +228,7 @@
   binname: skaffold
   visiblename: sysutils/skaffold
   version: 2.16.1
-  origversion: 2.16.1nb16
+  origversion: 2.16.1nb17
   status: outdated
   summary: Command line tool for Kubernetes application development
   maintainers:
@@ -240,7 +240,7 @@
   binname: skaffold
   visiblename: sysutils/skaffold
   version: 2.16.1
-  origversion: 2.16.1nb17
+  origversion: 2.16.1nb18
   status: outdated
   summary: Command line tool for Kubernetes application development
   maintainers:
@@ -251,7 +251,7 @@
   subrepo: extras
   binname: skaffold
   visiblename: skaffold
-  version: 2.25.0
+  version: 2.26.0
   origversion: null
   status: newest
   licenses:
@@ -262,7 +262,7 @@
   visiblename: skaffold
   version: 2.25.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Skaffold is a command line tool that facilitates continuous development for Kubernetes applications.
   maintainers:
     - david@davidjharder.ca
@@ -276,7 +276,7 @@
   visiblename: skaffold-dbginfo
   version: 2.25.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Debug symbols for skaffold
   maintainers:
     - david@davidjharder.ca
@@ -301,9 +301,18 @@
   subrepo: devops
   binname: skaffold
   visiblename: skaffold
+  version: 2.26.0
+  origversion: 2.26.0-1~ops2deb
+  status: newest
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: skaffold
+  visiblename: skaffold
   version: 2.25.0
   origversion: 2.25.0-1~ops2deb
-  status: newest
+  status: legacy
   maintainers:
     - ops2deb@upciti.com
 - repo: wakemeops
@@ -499,6 +508,15 @@
   subrepo: devops
   binname: skaffold
   visiblename: skaffold
+  version: 2.11.0
+  origversion: 2.11.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: skaffold
+  visiblename: skaffold
   version: 2.10.1
   origversion: 2.10.1-1~ops2deb
   status: legacy
@@ -519,15 +537,6 @@
   visiblename: skaffold
   version: 2.9.0
   origversion: 2.9.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: skaffold
-  visiblename: skaffold
-  version: 2.8.0
-  origversion: 2.8.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -726,15 +735,6 @@
   visiblename: skaffold
   version: 1.39.1
   origversion: 1.39.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: skaffold
-  visiblename: skaffold
-  version: 1.39.0
-  origversion: 1.39.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
