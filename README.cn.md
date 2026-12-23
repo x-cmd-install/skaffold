@@ -48,22 +48,22 @@ x install skaffold
 
 ## 流行度
 
-- **Star**: 15,940 · **Fork**: 1,716 · **开放 issue**: 4,284 · **贡献者**: 443
+- **Star**: 15,941 · **Fork**: 1,717 · **开放 issue**: 4,284 · **贡献者**: 443
 
 ## 累计统计
 
-- **发布数**: 202 · **已合并 PR**: 4898 · **开放 PR**: 93 · **已关闭 issue**: 3447 · **开放 issue**: 837 · **提交数**: 9267
+- **发布数**: 202 · **已合并 PR**: 4898 · **开放 PR**: 94 · **已关闭 issue**: 3447 · **开放 issue**: 837 · **提交数**: 9267
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 7 | 9 | 0 | 1 | 7 |
-| last60d | 2026-10-23 | 1 | 14 | 12 | 0 | 2 | 14 |
-| 90d | 2026-09-23 | 1 | 16 | 20 | 0 | 3 | 17 |
-| last180d | 2026-06-25 | 4 | 40 | 35 | 3 | 12 | 39 |
-| 360d | 2025-12-27 | 15 | 125 | 57 | 11 | 28 | 122 |
-| last720d | 2025-01-01 | 22 | 276 | 77 | 39 | 78 | 275 |
+| 30d | 2026-11-23 | 1 | 7 | 10 | 0 | 1 | 7 |
+| last60d | 2026-10-24 | 1 | 14 | 13 | 0 | 2 | 14 |
+| 90d | 2026-09-24 | 1 | 16 | 21 | 0 | 3 | 17 |
+| last180d | 2026-06-26 | 4 | 39 | 34 | 3 | 9 | 39 |
+| 360d | 2025-12-28 | 15 | 125 | 58 | 11 | 28 | 122 |
+| last720d | 2025-01-02 | 22 | 276 | 78 | 39 | 78 | 275 |
 
 ## Release 资产
 
@@ -92,18 +92,6 @@ x install skaffold
 | [VERSION](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.26.0/VERSION) | 8 B | `other` |
 | [VERSION.sig](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.26.0/VERSION.sig) | 71 B | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/skaffold) 上共有 **80** 个发行版报告此项目。**5** 个 ✅ 已是最新上游版本，**19** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `2.25.0` | ⚠️ outdated |
-| Homebrew | `2.26.0` | ✅ latest |
-| Nix unstable | `2.25.0` | ⚠️ outdated |
-| Void | `2.24.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.26.0` | ✅ latest |
-
 ## 改进这些数据
 
 skaffold 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `skaffold` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -113,4 +101,4 @@ skaffold 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261222.yml` · 2026-12-22T06:51:04Z._
+_数据快照: `data/card/261223.yml` · 2026-12-23T06:14:53Z._

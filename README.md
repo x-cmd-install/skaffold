@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 15,940 · **Forks**: 1,716 · **Open issues**: 4,284 · **Contributors**: 443
+- **Stars**: 15,941 · **Forks**: 1,717 · **Open issues**: 4,284 · **Contributors**: 443
 
 ## Totals (cumulative)
 
-- **Releases**: 202 · **Merged PRs**: 4898 · **Open PRs**: 93 · **Closed issues**: 3447 · **Open issues**: 837 · **Commits**: 9267
+- **Releases**: 202 · **Merged PRs**: 4898 · **Open PRs**: 94 · **Closed issues**: 3447 · **Open issues**: 837 · **Commits**: 9267
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 7 | 9 | 0 | 1 | 7 |
-| last60d | 2026-10-23 | 1 | 14 | 12 | 0 | 2 | 14 |
-| 90d | 2026-09-23 | 1 | 16 | 20 | 0 | 3 | 17 |
-| last180d | 2026-06-25 | 4 | 40 | 35 | 3 | 12 | 39 |
-| 360d | 2025-12-27 | 15 | 125 | 57 | 11 | 28 | 122 |
-| last720d | 2025-01-01 | 22 | 276 | 77 | 39 | 78 | 275 |
+| 30d | 2026-11-23 | 1 | 7 | 10 | 0 | 1 | 7 |
+| last60d | 2026-10-24 | 1 | 14 | 13 | 0 | 2 | 14 |
+| 90d | 2026-09-24 | 1 | 16 | 21 | 0 | 3 | 17 |
+| last180d | 2026-06-26 | 4 | 39 | 34 | 3 | 9 | 39 |
+| 360d | 2025-12-28 | 15 | 125 | 58 | 11 | 28 | 122 |
+| last720d | 2025-01-02 | 22 | 276 | 78 | 39 | 78 | 275 |
 
 ## Release assets
 
@@ -92,18 +92,6 @@ Lowest-scoring checks:
 | [VERSION](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.26.0/VERSION) | 8 B | `other` |
 | [VERSION.sig](https://github.com/GoogleContainerTools/skaffold/releases/download/v2.26.0/VERSION.sig) | 71 B | `other` |
 
-## Distribution status
-
-Reported by **80** distros on [repology.org](https://repology.org/project/skaffold). **5** are ✅ on the latest upstream release, **19** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `2.25.0` | ⚠️ outdated |
-| Homebrew | `2.26.0` | ✅ latest |
-| Nix unstable | `2.25.0` | ⚠️ outdated |
-| Void | `2.24.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.26.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for skaffold lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `skaffold` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -113,4 +101,4 @@ Install metadata for skaffold lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:51:02Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:14:50Z._
